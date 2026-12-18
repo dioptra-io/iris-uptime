@@ -12,7 +12,7 @@
     "uptimeYear": "99.99%",
     "time": 382,
     "timeDay": 386,
-    "timeWeek": 290,
+    "timeWeek": 286,
     "timeMonth": 365,
     "timeYear": 366,
     "dailyMinutesDown": {
@@ -24,16 +24,16 @@
     "url": "https://api.iris.dioptra.io/status",
     "icon": "https://icons.duckduckgo.com/ip3/api.iris.dioptra.io.ico",
     "slug": "iris-production-api",
-    "status": "up",
-    "uptime": "97.96%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "94.52%",
+    "status": "down",
+    "uptime": "97.97%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "94.51%",
     "uptimeYear": "97.29%",
-    "time": 23125,
+    "time": 23133,
     "timeDay": 27535,
-    "timeWeek": 29009,
-    "timeMonth": 28274,
+    "timeWeek": 29079,
+    "timeMonth": 28259,
     "timeYear": 24383,
     "dailyMinutesDown": {
       "2026-06-29": 901,
@@ -48,7 +48,8 @@
       "2026-10-21": 401,
       "2026-11-27": 740,
       "2026-11-26": 1440,
-      "2026-11-25": 218
+      "2026-11-25": 218,
+      "2026-12-18": 5
     }
   },
   {
@@ -56,16 +57,16 @@
     "url": "https://api.dev.iris.dioptra.io/status",
     "icon": "https://icons.duckduckgo.com/ip3/api.dev.iris.dioptra.io.ico",
     "slug": "iris-development-api",
-    "status": "up",
+    "status": "down",
     "uptime": "97.62%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "94.52%",
     "uptimeYear": "97.30%",
     "time": 1313,
     "timeDay": 1429,
-    "timeWeek": 1814,
-    "timeMonth": 1822,
+    "timeWeek": 1841,
+    "timeMonth": 1816,
     "timeYear": 1383,
     "dailyMinutesDown": {
       "2026-06-29": 901,
@@ -80,7 +81,8 @@
       "2026-10-21": 397,
       "2026-11-27": 741,
       "2026-11-26": 1440,
-      "2026-11-25": 218
+      "2026-11-25": 218,
+      "2026-12-18": 0
     }
   }
 ]
