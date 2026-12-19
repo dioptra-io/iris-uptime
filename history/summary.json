@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 382,
-    "timeDay": 386,
-    "timeWeek": 286,
-    "timeMonth": 365,
+    "timeDay": 317,
+    "timeWeek": 290,
+    "timeMonth": 364,
     "timeYear": 366,
     "dailyMinutesDown": {
       "2025-12-24": 33
@@ -25,16 +25,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.iris.dioptra.io.ico",
     "slug": "iris-production-api",
     "status": "down",
-    "uptime": "97.97%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "94.51%",
-    "uptimeYear": "97.29%",
-    "time": 23133,
-    "timeDay": 27535,
+    "uptime": "97.95%",
+    "uptimeDay": "66.89%",
+    "uptimeWeek": "95.27%",
+    "uptimeMonth": "93.44%",
+    "uptimeYear": "97.20%",
+    "time": 23144,
+    "timeDay": 0,
     "timeWeek": 29079,
     "timeMonth": 28259,
-    "timeYear": 24383,
+    "timeYear": 24394,
     "dailyMinutesDown": {
       "2026-06-29": 901,
       "2026-06-28": 869,
@@ -49,7 +49,8 @@
       "2026-11-27": 740,
       "2026-11-26": 1440,
       "2026-11-25": 218,
-      "2026-12-18": 5
+      "2026-12-19": 225,
+      "2026-12-18": 252
     }
   },
   {
@@ -58,16 +59,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.dev.iris.dioptra.io.ico",
     "slug": "iris-development-api",
     "status": "down",
-    "uptime": "97.62%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "94.52%",
-    "uptimeYear": "97.30%",
-    "time": 1313,
-    "timeDay": 1429,
+    "uptime": "97.61%",
+    "uptimeDay": "67.22%",
+    "uptimeWeek": "95.32%",
+    "uptimeMonth": "93.45%",
+    "uptimeYear": "97.21%",
+    "time": 1314,
+    "timeDay": 0,
     "timeWeek": 1841,
     "timeMonth": 1816,
-    "timeYear": 1383,
+    "timeYear": 1385,
     "dailyMinutesDown": {
       "2026-06-29": 901,
       "2026-06-28": 864,
@@ -82,7 +83,8 @@
       "2026-11-27": 741,
       "2026-11-26": 1440,
       "2026-11-25": 218,
-      "2026-12-18": 0
+      "2026-12-19": 225,
+      "2026-12-18": 247
     }
   }
 ]
